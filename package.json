@@ -1,0 +1,19 @@
+{
+  "name": "light-reader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimalist online reader and regex search engine for the LDS Standard Works.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "build:canon": "uv run python scripts/build_canon.py"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.9"
+  }
+}
